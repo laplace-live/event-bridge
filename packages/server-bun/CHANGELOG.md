@@ -1,5 +1,11 @@
 # @laplace.live/event-bridge-server
 
+## 0.3.22
+
+### Patch Changes
+
+- 7e1c9d5: Take the event types from `@laplace.live/chat-sdk`, which replaces the frozen `@laplace.live/event-types`. The types are identical.
+
 ## 0.3.21
 
 ### Patch Changes
