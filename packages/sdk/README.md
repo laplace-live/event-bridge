@@ -175,7 +175,7 @@ client.on('gift', event => {
 
 ## Event Types
 
-Event types are imported from `@laplace.live/event-types` package. See the [documentation](https://chat.laplace.live/event-types) for available event types.
+Event types are imported from the `@laplace.live/chat-sdk` package. See the [documentation](https://chat.laplace.live/event-types) for available event types.
 
 ## License
 

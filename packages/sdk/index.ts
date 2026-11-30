@@ -1,4 +1,4 @@
-import type { LaplaceEvent, LaplaceEventTypes } from '@laplace.live/event-types'
+import type { LaplaceEvent, LaplaceEventTypes } from '@laplace.live/chat-sdk'
 
 // Connection state enum to represent the current state of the connection
 export enum ConnectionState {

@@ -1,4 +1,4 @@
-import type { LaplaceEvent } from '@laplace.live/event-types'
+import type { LaplaceEvent } from '@laplace.live/chat-sdk'
 import type React from 'react'
 import { useEffect, useRef } from 'react'
 

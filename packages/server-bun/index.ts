@@ -1,5 +1,5 @@
 import { parseArgs } from 'node:util'
-import type { LaplaceEvent } from '@laplace.live/event-types'
+import type { LaplaceEvent } from '@laplace.live/chat-sdk'
 import type { ServerWebSocket } from 'bun'
 
 import pkg from './package.json' with { type: 'json' }
