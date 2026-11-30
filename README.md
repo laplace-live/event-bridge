@@ -177,4 +177,4 @@ The SDK (`@laplace.live/event-bridge-sdk`) follows a structured release process 
 
 ## License
 
-AGPL and MIT
+AGPL-3.0 and Apache-2.0

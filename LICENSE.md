@@ -12,7 +12,7 @@ This monorepo contains multiple packages with different licenses:
 
 ### SDK Package
 
-- `packages/sdk` - MIT
+- `packages/sdk` - Apache-2.0
 
 ## License Details
 
@@ -27,21 +27,22 @@ The server packages are licensed under AGPL-3.0, which is a strong copyleft lice
 
 For the full AGPL-3.0 license text, see the LICENSE file in the respective package directories.
 
-### MIT License
+### Apache License 2.0
 
-The SDK package is licensed under the MIT License, which is a permissive license. This means:
+The SDK package is licensed under the Apache License 2.0, which is a permissive license. This means:
 
-- You can use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+- You can use, copy, modify, distribute, and sublicense the software
+- It includes an express grant of patent rights from contributors
 - The software is provided "as is" without warranty
-- You must include the copyright notice and license text in copies
+- You must include the license and any copyright or attribution notices in distributions
 
-For the full MIT license text, see `packages/sdk/LICENSE`.
+For the full Apache-2.0 license text, see `packages/sdk/LICENSE`.
 
 ## Why Different Licenses?
 
 - **Server packages (AGPL-3.0)**: I use AGPL for server components to ensure that improvements to the server infrastructure benefit the community. If you run a modified version of our server, you must share those modifications.
 
-- **SDK package (MIT)**: I use MIT for the client SDK to allow maximum flexibility for developers integrating with LAPLACE Event Bridge in their applications, including proprietary software.
+- **SDK package (Apache-2.0)**: I use Apache-2.0 for the client SDK to allow maximum flexibility for developers integrating with LAPLACE Event Bridge in their applications, including proprietary software.
 
 ## Questions?
 

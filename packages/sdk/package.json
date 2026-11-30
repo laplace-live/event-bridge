@@ -4,7 +4,7 @@
   "version": "1.3.0",
   "module": "index.ts",
   "types": "index.ts",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "type": "module",
   "repository": {
     "type": "git",

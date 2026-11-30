@@ -179,4 +179,4 @@ Event types are imported from the `@laplace.live/chat-sdk` package. See the [doc
 
 ## License
 
-MIT
+Apache-2.0
