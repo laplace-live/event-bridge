@@ -28,7 +28,7 @@ The system uses a role-based WebSocket connection where:
 - **Languages**: TypeScript (primary), Go (server implementation)
 - **Package Manager**: Bun (workspace mode) / pnpm
 - **Monorepo Structure**: Managed via workspaces
-- **Event Types**: `@laplace.live/event-types` package
+- **Event Types**: `@laplace.live/chat-sdk` package (it replaced the frozen `@laplace.live/event-types`)
 
 ## Project Structure
 
@@ -90,7 +90,7 @@ go run ./packages/server --auth "token" --host 0.0.0.0 --debug
 
 ### Event Types
 
-Events follow the `LaplaceEvent` interface from `@laplace.live/event-types`:
+Events follow the `LaplaceEvent` interface from `@laplace.live/chat-sdk`:
 
 - `message` - Chat messages
 - `gift` - Gift events
@@ -119,13 +119,13 @@ bun run --cwd packages/server-bun start --debug
 When modifying the SDK:
 
 - Maintain backward compatibility
-- Update TypeScript types in sync with event-types package
+- Update TypeScript types in sync with `@laplace.live/chat-sdk`
 - Test with multiple framework examples
 - Build before publishing: `bun run build:sdk`
 
 ### Adding New Event Types
 
-1. Event types are defined in the external `@laplace.live/event-types` package
+1. Event types are defined in the external `@laplace.live/chat-sdk` package
 2. SDK automatically picks up new types via TypeScript inference
 3. No SDK changes needed for new event types
 

@@ -2,8 +2,8 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { homedir } from 'node:os'
 import { join } from 'node:path'
+import type { LaplaceEvent } from '@laplace.live/chat-sdk'
 import { ConnectionState, LaplaceEventBridgeClient } from '@laplace.live/event-bridge-sdk'
-import type { LaplaceEvent } from '@laplace.live/event-types'
 import {
   ConsolePosition,
   createCliRenderer,

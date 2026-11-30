@@ -13,8 +13,8 @@
     "typescript": "^5.9.2"
   },
   "dependencies": {
+    "@laplace.live/chat-sdk": "^1.0.0",
     "@laplace.live/event-bridge-sdk": "latest",
-    "@laplace.live/event-types": "^2.0.18",
     "@laplace.live/internal": "^1.3.18",
     "@opentui/core": "^0.3.1",
     "@opentui/react": "^0.3.1",

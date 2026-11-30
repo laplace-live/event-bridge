@@ -10,8 +10,8 @@
     "build": "bun run build.ts"
   },
   "dependencies": {
+    "@laplace.live/chat-sdk": "^1.0.0",
     "@laplace.live/event-bridge-sdk": "latest",
-    "@laplace.live/event-types": "^2.0.18",
     "bun-plugin-tailwind": "^0.1.2",
     "clsx": "^2.1.1",
     "motion": "^12.40.0",
