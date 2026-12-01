@@ -21,7 +21,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.2",
-    "@changesets/cli": "^3.0.3",
+    "@changesets/cli": "^3.1.0",
     "@laplace.live/chat-sdk": "^1.0.0",
     "prettier": "^3.9.9"
   }
